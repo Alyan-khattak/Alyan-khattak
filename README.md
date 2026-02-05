@@ -1,7 +1,7 @@
 <!-- HEADER SECTION: Neon Gradient with One Piece Quote -->
 <div align="center">
   <!-- THE BACKGROUND GIF (THE WORLD) -->
-  <img src="https://github.com/user-attachments/assets/38be83a3-dbb3-464f-a154-a17baec5c62f" width="100%" style="border-radius: 15px 15px 0px 0px;" />
+ <!--   <img src="https://github.com/user-attachments/assets/38be83a3-dbb3-464f-a154-a17baec5c62f" width="100%" style="border-radius: 15px 15px 0px 0px;" />
 
   <!-- THE DYNAMIC EGG BANNER (THE IDENTITY) -->
   <img src="https://capsule-render.vercel.app/api?type=egg&color=0:000000,50:A800FF,100:FF00E0&height=200&section=header&text=MUHAMMAD%20ALYAN%20KHATTAK&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=30&desc=⚓%20SOFTWARE%20DEVELOPER%20|%20SEEKING%20THE%20ONE%20PIECE%20⚔️&descAlignY=60&descSize=20" width="100%" style="margin-top: -5px;" />
