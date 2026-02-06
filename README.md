@@ -1,7 +1,7 @@
 <!-- HEADER SECTION: Neon Gradient with One Piece Quote -->
 <div align="center">
   <!-- THE BACKGROUND GIF (THE WORLD) -->
- <!--   <img src="https://github.com/user-attachments/assets/38be83a3-dbb3-464f-a154-a17baec5c62f" width="100%" style="border-radius: 15px 15px 0px 0px;" />
+ <!--   <img src="https://github.com/user-attachments/assets/38be83a3-dbb3-464f-a154-a17baec5c62f" width="100%" style="border-radius: 15px 15px 0px 0px;" /> -->
 
   <!-- THE DYNAMIC EGG BANNER (THE IDENTITY) -->
   <img src="https://capsule-render.vercel.app/api?type=egg&color=0:000000,50:A800FF,100:FF00E0&height=200&section=header&text=MUHAMMAD%20ALYAN%20KHATTAK&fontSize=50&fontColor=ffffff&animation=twinkling&fontAlignY=30&desc=⚓%20SOFTWARE%20DEVELOPER%20|%20SEEKING%20THE%20ONE%20PIECE%20⚔️&descAlignY=60&descSize=20" width="100%" style="margin-top: -5px;" />
@@ -78,45 +78,54 @@ const alyan: PirateDeveloper = {
   <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" />
 </div>
 
----
+
 
 <!-- SECTION 6: THE NEW WORLD NAVIGATION (CURRENT FOCUS) -->
-## 🔭 Enter The New World (Current Focus)
+## 🔭 NAVIGATING THE NEW WORLD
 
 <table border="0">
   <tr>
     <td width="60%" valign="top">
       <br />
-      <!-- QUEST 1: OPEN SOURCE -->
-      <p align="left">
-        <img src="https://img.shields.io/badge/QUEST_01-OPEN_SOURCE_FRONTIER-00f2ff?style=for-the-badge&logo=github&logoColor=black" /><br />
-        <b>💠 Objective:</b> <code>Setting sail to contribute to Tech Communities</code><br />
-        <b>⚡ Status:</b> <font color="#00f2ff">Drafting the Map</font> 💠 ⚪ ⚪ ⚪ ⚪
-      </p>
-      <!-- QUEST 2: AI RESEARCH -->
-      <p align="left">
-        <img src="https://img.shields.io/badge/QUEST_02-AI_RESEARCH_HORIZON-FF00E0?style=for-the-badge&logo=openai&logoColor=white" /><br />
-        <b>🧠 Objective:</b> <code>Exploring the vast sea of Machine Learning</code><br />
-        <b>⚡ Status:</b> <font color="#FF00E0">Sighting the Coast</font> 💠 ⚪ ⚪ ⚪ ⚪
-      </p>
-      <!-- QUEST 3: DJANGO -->
-      <p align="left">
-        <img src="https://img.shields.io/badge/QUEST_03-DJANGO_SHIPWRIGHT-7cfc00?style=for-the-badge&logo=django&logoColor=black" /><br />
-        <b>🚢 Objective:</b> <code>Building my first Full-Stack vessels with Django</code><br />
-        <b>⚡ Status:</b> <font color="#7cfc00">Gathering the Crew</font> 💠 💠 ⚪ ⚪ ⚪
-      </p>
+      <img src="https://img.shields.io/badge/PHASE_01-AI_EXPLORATION-FF00E0?style=for-the-badge&logo=openai&logoColor=white" />
       <br />
-      <p align="left">
-        <i>"The New World is calling... I'm looking forward to every line of code on this journey!"</i>
-      </p>
+      <b>🧠 Current Logic:</b> <code>"I am now exploring ai and soon gona start learning it"</code><br />
+      <b>⚡ Status:</b> <font color="#FF00E0">Redirecting Core Systems...</font>
+      <br /><br />
+      <img src="https://img.shields.io/badge/PHASE_02-FULL_STACK_DEV-39ff14?style=for-the-badge&logo=django&logoColor=black" />
+      <br />
+      <b>🚢 Objective:</b> <code>"Building sites that help people"</code><br />
+      <b>⚡ Status:</b> <font color="#39ff14">Laying the Foundation...</font>
+      <br /><br />
+      <img src="https://img.shields.io/badge/PHASE_03-OPEN_SOURCE-00f2ff?style=for-the-badge&logo=github&logoColor=black" />
+      <br />
+      <b>💠 Frontier:</b> <code>Preparing to contribute, learn, and grow with the dev community</code><br />
+      <b>⚡ Status:</b> <font color="#00f2ff">Exploring projects & understanding workflows...</font>
+      <br /><br />
+      <i>"THE New World is calling... i'm looking forward to every line of code on this journey"</i>
     </td>
     <td width="40%" align="center" valign="middle">
-      <!-- YOUR GIF ON THE RIGHT -->
-      <img src="https://github.com/user-attachments/assets/776d4f82-965d-46a7-aa46-174657770233" width="300" style="border-radius: 15px; border: 2px solid #00f2ff;" />
+      <img src="https://github.com/user-attachments/assets/776d4f82-965d-46a7-aa46-174657770233" width="280" />
+      <br />
+      <img src="https://img.shields.io/badge/FOCUS_SHIFT-ACTIVE-00f2ff?style=flat-square" />
     </td>
   </tr>
-</table>>
+</table>
 
+
+<!-- SECTION: THE CAPTAIN'S BOUNTY (GITHUB STATS) -->
+<h2 align="left">📊 NAVIGATIONAL ANALYTICS (Bounty Dashboard)</h2>
+
+  <!-- ACTIVITY GRAPH (Working stable service) -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Alyan-khattak&bg_color=0d1117&color=00f2ff&line=FF00E0&point=ffffff&area=true&hide_border=true" width="100%" alt="Activity Graph" />
+</div>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MISSION-LAUGH_TALE-FF00E0?style=flat-square" />
+  <img src="https://img.shields.io/badge/RANK-PIRATE_KING_CANDIDATE-00f2ff?style=flat-square" />
+</p>
+
+---
 
 <!-- SECTION 7: VIVRE CARD & DEN DEN MUSHI (COMMUNICATION) -->
 <div align="center">
